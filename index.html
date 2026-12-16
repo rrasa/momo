@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Momo · Teman fokusmu</title>
+    <meta name="theme-color" content="#fff7ed" />
+    <link rel="icon" href="/cat.svg" />
+  </head>
+  <body>
+    <header>
+      <a href="#kamar" class="brand"><img src="/cat.svg" alt="" />Momo</a>
+      <nav>
+        <a href="#kamar"><i data-lucide="house"></i>Kamar</a
+        ><a href="#kebiasaan"><i data-lucide="list-checks"></i>Kebiasaan</a
+        ><a href="#statistik"
+          ><i data-lucide="chart-no-axes-column"></i>Statistik</a
+        >
+      </nav>
+      <div class="tools">
+        <button id="sound" aria-label="Suara">
+          <i data-lucide="volume-2"></i></button
+        ><button id="settings" aria-label="Pengaturan">
+          <i data-lucide="settings"></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div class="top">
+        <section class="room">
+          <canvas aria-label="Momo, kucing oranye di kamar pastel"></canvas>
+          <div class="level">
+            <b><i data-lucide="star"></i><span id="lvl"></span></b>
+            <div class="track"><div></div></div>
+            <small id="xp"></small>
+          </div>
+          <button id="decor"><i data-lucide="paintbrush"></i>Dekorasi</button>
+          <div id="bubble" role="status"></div>
+          <div class="actions">
+            <button id="food"><i data-lucide="fish"></i>Beri makan</button
+            ><button id="play"><i data-lucide="volleyball"></i>Main</button
+            ><button id="pet"><i data-lucide="hand-heart"></i>Elus</button>
+          </div>
+        </section>
+        <section class="timer panel">
+          <div class="mode">
+            <button id="focus">Fokus</button
+            ><button id="rest">Istirahat</button>
+          </div>
+          <div class="dial">
+            <svg viewBox="0 0 220 220">
+              <circle cx="110" cy="110" r="100" />
+              <circle id="arc" cx="110" cy="110" r="100" pathLength="100" />
+            </svg>
+            <i data-lucide="sprout"></i><strong id="clock">25:00</strong
+            ><span id="phase">Waktunya fokus</span>
+          </div>
+          <div class="startrow">
+            <button id="start" class="primary"></button
+            ><button id="reset" aria-label="Ulangi timer">
+              <i data-lucide="rotate-ccw"></i>
+            </button>
+          </div>
+          <div class="goal">
+            <span id="sessions"></span><span id="dots"></span>
+          </div>
+        </section>
+      </div>
+      <div class="bottom">
+        <section class="panel habits">
+          <div class="row">
+            <h2><i data-lucide="list-checks"></i>Kebiasaan hari ini</h2>
+            <button id="add" aria-label="Tambah kebiasaan">
+              <i data-lucide="plus"></i>
+            </button>
+          </div>
+          <div id="tasks"></div>
+        </section>
+        <section class="panel stats">
+          <div class="row">
+            <h2><i data-lucide="chart-no-axes-column"></i>Fokus mingguan</h2>
+            <a href="#statistik" id="more" aria-label="Lihat statistik"
+              ><i data-lucide="arrow-up-right"></i
+            ></a>
+          </div>
+          <div id="chart"></div>
+        </section>
+      </div>
+    </main>
+    <dialog aria-labelledby="title">
+      <div class="row">
+        <h2 id="title"></h2>
+        <button id="close" aria-label="Tutup"><i data-lucide="x"></i></button>
+      </div>
+      <div id="contents"></div>
+    </dialog>
+    <div id="alert" role="status"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
